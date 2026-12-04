@@ -1,0 +1,556 @@
+{
+ "paquet-enveloppe": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 24,
+  "affichage_grand": 32,
+  "images": 4,
+  "duree_ms": 110,
+  "teintable": true
+ },
+ "paquet-ver": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 24,
+  "affichage_grand": 32,
+  "images": 4,
+  "duree_ms": 120,
+  "teintable": true
+ },
+ "paquet-virus": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 24,
+  "affichage_grand": 32,
+  "images": 4,
+  "duree_ms": 90,
+  "teintable": true
+ },
+ "paquet-cadenas": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 24,
+  "affichage_grand": 32,
+  "images": 4,
+  "duree_ms": 110,
+  "teintable": true
+ },
+ "paquet-bombe": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 24,
+  "affichage_grand": 32,
+  "images": 4,
+  "duree_ms": 80,
+  "teintable": true
+ },
+ "defense-bouclier": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-bouclier-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-viseur": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-viseur-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-sablier": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-sablier-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-antenne": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-antenne-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-tourelle": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true,
+  "rotation": "canon vers +x à 0° ; pivoter vers la cible"
+ },
+ "defense-tourelle-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ },
+ "effet-projectile": {
+  "canevas": [
+   16,
+   16
+  ],
+  "ancre": [
+   8,
+   8
+  ],
+  "affichage": 16,
+  "images": 1,
+  "teintable": true
+ },
+ "effet-impact": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 32,
+  "images": 3,
+  "duree_ms": 60,
+  "teintable": true,
+  "boucle": false
+ },
+ "effet-disparition": {
+  "canevas": [
+   40,
+   40
+  ],
+  "ancre": [
+   20,
+   20
+  ],
+  "affichage": 40,
+  "images": 4,
+  "duree_ms": 70,
+  "teintable": true,
+  "boucle": false
+ },
+ "effet-ralenti": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": [
+   24,
+   24
+  ],
+  "affichage": 48,
+  "images": 1,
+  "teintable": true,
+  "note": "×1,33 autour d'un grand paquet ; rotation lente (30°/s)"
+ },
+ "defense-socle": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": [
+   24,
+   24
+  ],
+  "affichage": 48,
+  "images": 1,
+  "teintable": false
+ },
+ "serveur": {
+  "canevas": [
+   96,
+   192
+  ],
+  "ancre": [
+   48,
+   96
+  ],
+  "affichage": [
+   96,
+   192
+  ],
+  "images": 1,
+  "teintable": false,
+  "voyants": [
+   [
+    71,
+    52.5
+   ],
+   [
+    71,
+    81.5
+   ],
+   [
+    71,
+    110.5
+   ],
+   [
+    71,
+    139.5
+   ],
+   [
+    71,
+    168.5
+   ]
+  ],
+  "voyant_rayon": 6.5,
+  "voyant_halo": 12,
+  "prise_y": 120
+ },
+ "hud-vie": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "hud-credits": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "hud-vague": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "alerte": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "info": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "conseil": {
+  "canevas": [
+   36,
+   36
+  ],
+  "ancre": [
+   18,
+   18
+  ],
+  "affichage": 36,
+  "images": 1,
+  "teintable": false
+ },
+ "fin-gagnee": {
+  "canevas": [
+   144,
+   144
+  ],
+  "ancre": [
+   72.0,
+   72.0
+  ],
+  "affichage": 144,
+  "images": 1,
+  "teintable": false
+ },
+ "fin-perdue": {
+  "canevas": [
+   144,
+   144
+  ],
+  "ancre": [
+   72.0,
+   72.0
+  ],
+  "affichage": 144,
+  "images": 1,
+  "teintable": false
+ },
+ "erreur-icone": {
+  "canevas": [
+   126,
+   126
+  ],
+  "ancre": [
+   63.0,
+   63.0
+  ],
+  "affichage": 126,
+  "images": 1,
+  "teintable": false
+ },
+ "tuile-fond": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche de la case",
+  "variantes": 6,
+  "poids": [
+   8,
+   3,
+   2,
+   2,
+   2,
+   2
+  ],
+  "rotation_aleatoire": [
+   0,
+   90,
+   180,
+   270
+  ]
+ },
+ "tuile-decor-puce-grande": {
+  "canevas": [
+   96,
+   96
+  ],
+  "ancre": "coin haut-gauche",
+  "cases": [
+   2,
+   2
+  ]
+ },
+ "tuile-decor-puce": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche",
+  "cases": [
+   1,
+   1
+  ]
+ },
+ "tuile-decor-condensateur": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche",
+  "cases": [
+   1,
+   1
+  ]
+ },
+ "tuile-decor-quartz": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche",
+  "cases": [
+   1,
+   1
+  ]
+ },
+ "tuile-decor-led": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche",
+  "cases": [
+   1,
+   1
+  ]
+ },
+ "tuile-cable": {
+  "canevas": [
+   48,
+   48
+  ],
+  "ancre": "coin haut-gauche de la case",
+  "images": 4,
+  "duree_ms": 125,
+  "sens_canonique": {
+   "horizontal": "gauche -> droite",
+   "vertical": "haut -> bas",
+   "coude-<v>-<h>": "côté vertical -> côté horizontal",
+   "entree-internet": "vers la droite",
+   "raccord-serveur": "depuis la gauche"
+  },
+  "sens_inverse": "jouer les images dans l'ordre f1, f4, f3, f2"
+ },
+ "defense-pot": {
+  "canevas": [
+   44,
+   44
+  ],
+  "ancre": [
+   22,
+   22
+  ],
+  "affichage": 38,
+  "images": 1,
+  "teintable": true
+ },
+ "defense-pot-icone": {
+  "canevas": [
+   32,
+   32
+  ],
+  "ancre": [
+   16,
+   16
+  ],
+  "affichage": 28,
+  "images": 1,
+  "teintable": true
+ }
+}

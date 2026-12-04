@@ -1,0 +1,125 @@
+{
+ "note": "Marges en px du monde (×1) ; les doubler pour les fichiers ×2. Coins fixes, bords étirés dans un sens, centre dans les deux.",
+ "cadres": {
+  "barre-bas": {
+   "taille_x1": [
+    48,
+    120
+   ],
+   "gauche": 8,
+   "haut": 22,
+   "droite": 8,
+   "bas": 8
+  },
+  "bouton": {
+   "taille_x1": [
+    60,
+    84
+   ],
+   "gauche": 15,
+   "haut": 15,
+   "droite": 15,
+   "bas": 15
+  },
+  "bouton-survol": {
+   "taille_x1": [
+    60,
+    84
+   ],
+   "gauche": 15,
+   "haut": 15,
+   "droite": 15,
+   "bas": 15
+  },
+  "touche": {
+   "taille_x1": [
+    32,
+    32
+   ],
+   "gauche": 9,
+   "haut": 9,
+   "droite": 9,
+   "bas": 12
+  },
+  "alerte": {
+   "taille_x1": [
+    72,
+    64
+   ],
+   "gauche": 18,
+   "haut": 18,
+   "droite": 18,
+   "bas": 18
+  },
+  "alerte-danger": {
+   "taille_x1": [
+    72,
+    64
+   ],
+   "gauche": 18,
+   "haut": 18,
+   "droite": 18,
+   "bas": 18
+  },
+  "alerte-info": {
+   "taille_x1": [
+    72,
+    64
+   ],
+   "gauche": 18,
+   "haut": 18,
+   "droite": 18,
+   "bas": 18
+  },
+  "cadre-fin-gagnee": {
+   "taille_x1": [
+    144,
+    144
+   ],
+   "gauche": 42,
+   "haut": 42,
+   "droite": 42,
+   "bas": 42
+  },
+  "cadre-fin-perdue": {
+   "taille_x1": [
+    144,
+    144
+   ],
+   "gauche": 42,
+   "haut": 42,
+   "droite": 42,
+   "bas": 42
+  },
+  "cadre-erreur": {
+   "taille_x1": [
+    144,
+    144
+   ],
+   "gauche": 42,
+   "haut": 42,
+   "droite": 42,
+   "bas": 42
+  },
+  "cadre-code": {
+   "taille_x1": [
+    48,
+    48
+   ],
+   "gauche": 12,
+   "haut": 12,
+   "droite": 12,
+   "bas": 12
+  },
+  "cadre-conseil": {
+   "taille_x1": [
+    48,
+    48
+   ],
+   "gauche": 15,
+   "haut": 15,
+   "droite": 15,
+   "bas": 15
+  }
+ }
+}
