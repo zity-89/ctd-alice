@@ -40,10 +40,10 @@ delai_entre_paquets = 0.8   # secondes entre deux paquets d'une vague
 # attaque : vie retirée au serveur s'il passe     recompense : crédits s'il est bloqué
 # couleurs possibles : "rouge" "orange" "jaune" "vert" "cyan" "bleu" "violet" "rose" "blanc" "gris"
 
-spam_vie = 20
-spam_vitesse = 100
+spam_vie = 30
+spam_vitesse = 130
 spam_attaque = 1
-spam_recompense = 3
+spam_recompense = 4
 spam_couleur = "jaune"
 
 ver_vie = 45
