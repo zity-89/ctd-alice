@@ -117,12 +117,10 @@ def quand_paquet_touche(defense, paquet, degats):
 # Un paquet est bloqué (sa vie tombe à 0).
 #   recompense : les crédits prévus dans les réglages
 def quand_paquet_bloque(paquet, recompense):
+    if paquet == "ver":
+        envoyer("spam")
     return recompense
 
-
-# Une vague commence.
-#   numero : le numéro de la vague
-#   on renvoie les crédits donnés au début de la vague (0 = rien)
 def quand_vague_commence(numero):
     credits = 0
     if numero % 3 == 0:
