@@ -189,4 +189,6 @@ def vague(numero):
 
 
 creer_defense("ids", nom="Sonde IDS", prix=70, degats=10, portee=150, cadence=2, couleur="blanc", forme="antenne")
+creer_amelioration("ids", "A", nom="Sonde rapide", prix=50, cadence=1)
+creer_amelioration("ids", "B", nom="Sonde longue portee", prix=45, portee=60)
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
