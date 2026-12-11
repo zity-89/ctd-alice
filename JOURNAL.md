@@ -3,3 +3,4 @@ ap08 : ce que j'ai appris : les variables, les fonctions et les conditions if/el
 ap08 : ce qui m'a bloque : rien de grave.
 ap09 : je reprends sur le poste : meme poste qu'avant
 ap09 : je reprends sur le poste : meme poste qu'avant
+ap09 : je reprends sur le poste : PowerShell
