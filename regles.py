@@ -30,7 +30,7 @@ from engine import envoyer, pause, afficher, creer_paquet, creer_defense, creer_
 plein_ecran = True          # True : le jeu s'ouvre en plein écran ; False : dans une fenêtre
 credits_depart = 200        # crédits pour acheter tes premières défenses
 vie_serveur = 30            # si elle tombe à 0, le serveur est compromis
-nombre_vagues = 20          # vagues à tenir pour gagner (0 = mode survie : vagues sans fin, record à battre)
+nombre_vagues = 0          # vagues à tenir pour gagner (0 = mode survie : vagues sans fin, record à battre)
 difficulte = "normal"       # "facile", "normal", "difficile" ou "tres difficile" (un record pour chaque niveau)
 survie_renfort = 15         # mode survie : % de vie gagné par les paquets à chaque vague
 delai_entre_paquets = 0.8   # secondes entre deux paquets d'une vague
@@ -160,7 +160,7 @@ def vague(numero):
         while budget >= 20:
             envoyer("virus")
             budget = budget - 20
-    if numero == nombre_vagues:
+    if numero % 5 == 0:
         pause(3)
         afficher("Alerte : rançongiciel détecté !")
         envoyer("rancongiciel")
@@ -209,6 +209,7 @@ creer_amelioration("ids", "A", nom="Sonde rapide", prix=50, cadence=1)
 creer_amelioration("ids", "B", nom="Sonde longue portee", prix=45, portee=60)
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
 creer_paquet("chiffre", nom="Paquet chiffr\u00e9", vie=80, vitesse=90, attaque=4, recompense=12, couleur="rose", forme="cadenas")
+
 
 
 
