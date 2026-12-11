@@ -4,3 +4,5 @@ ap08 : ce qui m'a bloque : rien de grave.
 ap09 : je reprends sur le poste : meme poste qu'avant
 ap09 : je reprends sur le poste : meme poste qu'avant
 ap09 : je reprends sur le poste : PowerShell
+ap09 : je reprends sur le poste : PowerShell
+ap09 : je reprends sur le poste : PowerShell
