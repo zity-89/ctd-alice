@@ -1,2 +1,7 @@
 vague_rancongiciel=5
 tirs_spam=3
+vague4_spam=8
+vague4_ver=3
+vague4_spam=8
+vague4_ver=3
+ddos=3,6,9
