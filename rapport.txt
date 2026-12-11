@@ -9,3 +9,4 @@ virus_vague10=5
 
 vague4_spam=8
 vague4_ver=3
+ddos=3,6,9
