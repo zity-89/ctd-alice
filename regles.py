@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+﻿# SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 Florent « fls » Sautour et Sébastien « sebthar » Tharaud
 #
 #   ____ _____ ____
@@ -109,6 +109,8 @@ def quand_paquet_touche(defense, paquet, degats):
         degats = degats * 2
     elif defense == "firewall" and paquet == "virus":
         degats = degats / 2
+    elif defense == "firewall" and paquet == "chiffre":
+        degats = 0
     return degats
 
 
@@ -162,6 +164,12 @@ def vague(numero):
         afficher("Alerte : rançongiciel détecté !")
         envoyer("rancongiciel")
 
+    if numero >= 4:
+        for i in range(numero // 2):
+            envoyer("ver")
+    if numero >= 6:
+        envoyer("chiffre")
+
 
 # =============================================================================
 #  ZONE 4 : TES CRÉATIONS (des appels de fonction)
@@ -199,3 +207,6 @@ creer_amelioration("ids", "B", nom="Sonde longue portee", prix=45, portee=60)
 creer_amelioration("ids", "A", nom="Sonde rapide", prix=50, cadence=1)
 creer_amelioration("ids", "B", nom="Sonde longue portee", prix=45, portee=60)
 lancer(globals())   # ne touche pas à cette ligne : elle lance le jeu
+creer_paquet("chiffre", nom="Paquet chiffr\u00e9", vie=80, vitesse=90, attaque=4, recompense=12, couleur="rose", forme="cadenas")
+
+
